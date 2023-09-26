@@ -6,3 +6,18 @@
 //
 
 import Foundation
+import RealmSwift
+
+final class Location: Object, ObjectKeyIdentifiable {
+    
+    @Persisted(primaryKey: true)
+    var _id : ObjectId
+    
+    @Persisted
+    var name = "Forest"
+    
+    // vazba v db
+    @Persisted
+    var mushrooms = RealmSwift.List<Mushroom>()
+    
+}

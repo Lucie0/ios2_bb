@@ -11,6 +11,13 @@
 		B8A24EB22AC2F1D600F165A1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24EB12AC2F1D600F165A1 /* ContentView.swift */; };
 		B8A24EB42AC2F1D700F165A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B8A24EB32AC2F1D700F165A1 /* Assets.xcassets */; };
 		B8A24EB72AC2F1D700F165A1 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B8A24EB62AC2F1D700F165A1 /* Preview Assets.xcassets */; };
+		B8A24EBF2AC2F27300F165A1 /* Realm in Frameworks */ = {isa = PBXBuildFile; productRef = B8A24EBE2AC2F27300F165A1 /* Realm */; };
+		B8A24EC12AC2F27300F165A1 /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B8A24EC02AC2F27300F165A1 /* RealmSwift */; };
+		B8A24EC42AC2F38400F165A1 /* Mushroom.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24EC32AC2F38400F165A1 /* Mushroom.swift */; };
+		B8A24EC62AC2F51800F165A1 /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24EC52AC2F51800F165A1 /* Location.swift */; };
+		B8A24EC92AC2F74F00F165A1 /* MushroomListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24EC82AC2F74F00F165A1 /* MushroomListView.swift */; };
+		B8A24ECB2AC2FC8D00F165A1 /* AddMushroomView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24ECA2AC2FC8D00F165A1 /* AddMushroomView.swift */; };
+		B8A24ECD2AC2FFDB00F165A1 /* MushroomDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24ECC2AC2FFDB00F165A1 /* MushroomDetailView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,6 +26,11 @@
 		B8A24EB12AC2F1D600F165A1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		B8A24EB32AC2F1D700F165A1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		B8A24EB62AC2F1D700F165A1 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B8A24EC32AC2F38400F165A1 /* Mushroom.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mushroom.swift; sourceTree = "<group>"; };
+		B8A24EC52AC2F51800F165A1 /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+		B8A24EC82AC2F74F00F165A1 /* MushroomListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MushroomListView.swift; sourceTree = "<group>"; };
+		B8A24ECA2AC2FC8D00F165A1 /* AddMushroomView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddMushroomView.swift; sourceTree = "<group>"; };
+		B8A24ECC2AC2FFDB00F165A1 /* MushroomDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MushroomDetailView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -26,6 +38,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B8A24EC12AC2F27300F165A1 /* RealmSwift in Frameworks */,
+				B8A24EBF2AC2F27300F165A1 /* Realm in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -51,6 +65,8 @@
 		B8A24EAE2AC2F1D600F165A1 /* Mushrooms */ = {
 			isa = PBXGroup;
 			children = (
+				B8A24EC72AC2F72200F165A1 /* Views */,
+				B8A24EC22AC2F36800F165A1 /* Model */,
 				B8A24EAF2AC2F1D600F165A1 /* MushroomsApp.swift */,
 				B8A24EB12AC2F1D600F165A1 /* ContentView.swift */,
 				B8A24EB32AC2F1D700F165A1 /* Assets.xcassets */,
@@ -65,6 +81,25 @@
 				B8A24EB62AC2F1D700F165A1 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B8A24EC22AC2F36800F165A1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B8A24EC32AC2F38400F165A1 /* Mushroom.swift */,
+				B8A24EC52AC2F51800F165A1 /* Location.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B8A24EC72AC2F72200F165A1 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B8A24EC82AC2F74F00F165A1 /* MushroomListView.swift */,
+				B8A24ECC2AC2FFDB00F165A1 /* MushroomDetailView.swift */,
+				B8A24ECA2AC2FC8D00F165A1 /* AddMushroomView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +118,10 @@
 			dependencies = (
 			);
 			name = Mushrooms;
+			packageProductDependencies = (
+				B8A24EBE2AC2F27300F165A1 /* Realm */,
+				B8A24EC02AC2F27300F165A1 /* RealmSwift */,
+			);
 			productName = Mushrooms;
 			productReference = B8A24EAC2AC2F1D600F165A1 /* Mushrooms.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +150,9 @@
 				Base,
 			);
 			mainGroup = B8A24EA32AC2F1D600F165A1;
+			packageReferences = (
+				B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
 			productRefGroup = B8A24EAD2AC2F1D600F165A1 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -138,7 +180,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				B8A24EB22AC2F1D600F165A1 /* ContentView.swift in Sources */,
+				B8A24EC92AC2F74F00F165A1 /* MushroomListView.swift in Sources */,
+				B8A24ECB2AC2FC8D00F165A1 /* AddMushroomView.swift in Sources */,
 				B8A24EB02AC2F1D600F165A1 /* MushroomsApp.swift in Sources */,
+				B8A24ECD2AC2FFDB00F165A1 /* MushroomDetailView.swift in Sources */,
+				B8A24EC62AC2F51800F165A1 /* Location.swift in Sources */,
+				B8A24EC42AC2F38400F165A1 /* Mushroom.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -342,6 +389,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B8A24EBE2AC2F27300F165A1 /* Realm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = Realm;
+		};
+		B8A24EC02AC2F27300F165A1 /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = B8A24EA42AC2F1D600F165A1 /* Project object */;
 }
