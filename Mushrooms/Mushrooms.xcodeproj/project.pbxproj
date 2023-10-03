@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B85AC8212ACC324F00A9846C /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85AC8202ACC324F00A9846C /* AuthManager.swift */; };
+		B85AC8252ACC37FB00A9846C /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85AC8242ACC37FB00A9846C /* LoginView.swift */; };
+		B85AC8272ACC3C1600A9846C /* RealmLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85AC8262ACC3C1600A9846C /* RealmLoadingView.swift */; };
 		B8A24EB02AC2F1D600F165A1 /* MushroomsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24EAF2AC2F1D600F165A1 /* MushroomsApp.swift */; };
 		B8A24EB22AC2F1D600F165A1 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A24EB12AC2F1D600F165A1 /* ContentView.swift */; };
 		B8A24EB42AC2F1D700F165A1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B8A24EB32AC2F1D700F165A1 /* Assets.xcassets */; };
@@ -21,6 +24,9 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B85AC8202ACC324F00A9846C /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+		B85AC8242ACC37FB00A9846C /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B85AC8262ACC3C1600A9846C /* RealmLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmLoadingView.swift; sourceTree = "<group>"; };
 		B8A24EAC2AC2F1D600F165A1 /* Mushrooms.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mushrooms.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B8A24EAF2AC2F1D600F165A1 /* MushroomsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MushroomsApp.swift; sourceTree = "<group>"; };
 		B8A24EB12AC2F1D600F165A1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -46,6 +52,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		B85AC81F2ACC323500A9846C /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				B85AC8202ACC324F00A9846C /* AuthManager.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
 		B8A24EA32AC2F1D600F165A1 = {
 			isa = PBXGroup;
 			children = (
@@ -65,6 +79,7 @@
 		B8A24EAE2AC2F1D600F165A1 /* Mushrooms */ = {
 			isa = PBXGroup;
 			children = (
+				B85AC81F2ACC323500A9846C /* Login */,
 				B8A24EC72AC2F72200F165A1 /* Views */,
 				B8A24EC22AC2F36800F165A1 /* Model */,
 				B8A24EAF2AC2F1D600F165A1 /* MushroomsApp.swift */,
@@ -98,6 +113,8 @@
 				B8A24EC82AC2F74F00F165A1 /* MushroomListView.swift */,
 				B8A24ECC2AC2FFDB00F165A1 /* MushroomDetailView.swift */,
 				B8A24ECA2AC2FC8D00F165A1 /* AddMushroomView.swift */,
+				B85AC8242ACC37FB00A9846C /* LoginView.swift */,
+				B85AC8262ACC3C1600A9846C /* RealmLoadingView.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -180,7 +197,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				B8A24EB22AC2F1D600F165A1 /* ContentView.swift in Sources */,
+				B85AC8212ACC324F00A9846C /* AuthManager.swift in Sources */,
 				B8A24EC92AC2F74F00F165A1 /* MushroomListView.swift in Sources */,
+				B85AC8252ACC37FB00A9846C /* LoginView.swift in Sources */,
+				B85AC8272ACC3C1600A9846C /* RealmLoadingView.swift in Sources */,
 				B8A24ECB2AC2FC8D00F165A1 /* AddMushroomView.swift in Sources */,
 				B8A24EB02AC2F1D600F165A1 /* MushroomsApp.swift in Sources */,
 				B8A24ECD2AC2FFDB00F165A1 /* MushroomDetailView.swift in Sources */,

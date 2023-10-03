@@ -70,12 +70,15 @@ struct MushroomRow: View {
     
     if mushrooms.isEmpty {
         // kdyz ma delat zmeny v objektech, musi byt v modu write
-        try? realm.write{
-            realm.add(Mushroom())
-//            realm.add(Mushroom())
-//            realm.add(Mushroom())
+        do {
+            try? realm.write{
+                realm.add(Mushroom())
+                //            realm.add(Mushroom())
+                //            realm.add(Mushroom())
+            } // todo catch
+        } catch {
+            print("")
         }
-        // todo catch
     }
     
     return MushroomListView()

@@ -52,12 +52,15 @@ struct MushroomDetailView: View {
                         // vytahnuti db z objektu, ktery editujeme
                         if let realm = editableMushroom.realm {
                             // upravovani objektu -- muze se nepovest
-                            try? realm.write({
-                                realm.delete(editableMushroom)
-                                // navigation back po smazani
-                                self.presentationMode.wrappedValue.dismiss()
-                            })
-                            // todo osetreni catch
+                            do {
+                                try realm.write{
+                                    realm.delete(editableMushroom)
+                                    // navigation back po smazani
+                                    self.presentationMode.wrappedValue.dismiss()
+                                }
+                            } catch {
+                                // todo osetreni catch
+                            }
                         } else {
                             //
                         }
