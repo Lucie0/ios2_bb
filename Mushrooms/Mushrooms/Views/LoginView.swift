@@ -37,11 +37,13 @@ struct LoginView: View {
                             authManager.signIn()
                         }
                         .buttonStyle(.bordered)
+                        .disabled(authManager.isLoading)
                         
                         Button("Log In"){
                             authManager.anonymousLogin()
                         }
                         .buttonStyle(.borderedProminent)
+                        .disabled(authManager.isLoading)
                     }
                     
                     
@@ -50,6 +52,7 @@ struct LoginView: View {
                     }
                     .buttonStyle(.borderless)
                     .padding()
+                    .disabled(authManager.isLoading)
                 }
                 .padding()
                 .navigationTitle("Log In")
