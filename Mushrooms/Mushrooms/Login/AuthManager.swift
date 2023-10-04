@@ -22,7 +22,7 @@ class AuthManager: ObservableObject {
     // anonymni prihlaseni
     func anonymousLogin() {
         initial()
-        
+        var syncUser: User?
         app.login(credentials: .anonymous) { [weak self] result in
             
             // na hlavnim vlakne zavolej asynchronne, predavame result do mainu
@@ -30,6 +30,7 @@ class AuthManager: ObservableObject {
             DispatchQueue.main.async {
                 switch(result) {
                 case .success(let user):
+                    syncUser = user
                     print("Logged in as anonymous user... with ID: \(user.id)")
                 case .failure(let error):
                     // optional kvuli tomu, ze vlakno s result uz nemusi existovat

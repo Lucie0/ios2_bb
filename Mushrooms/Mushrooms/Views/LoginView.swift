@@ -40,7 +40,7 @@ struct LoginView: View {
                         .disabled(authManager.isLoading)
                         
                         Button("Log In"){
-                            authManager.anonymousLogin()
+                            authManager.login()
                         }
                         .buttonStyle(.borderedProminent)
                         .disabled(authManager.isLoading)
