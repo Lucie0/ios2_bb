@@ -11,8 +11,8 @@ import RealmSwift
 
 struct RealmLoadingView: View {
     // kterou db ma otevrit
-    @AutoOpen(appId: "mushrooms-rvbxg") var openRealm
-//    @AutoOpen(appId: "application-0-rbbsw") var openRealm
+//    @AutoOpen(appId: "mushrooms-rvbxg") var openRealm
+    @AutoOpen(appId: "application-0-rbbsw") var openRealm // moje
     
     var body: some View {
         switch (openRealm) {

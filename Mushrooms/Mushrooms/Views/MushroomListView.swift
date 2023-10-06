@@ -14,6 +14,8 @@ struct MushroomListView: View {
     @ObservedResults(Mushroom.self) // chceme vytahnout entitu Mushroom
     var mushrooms
     
+    @StateObject var authManager = AuthManager()
+    
     var body: some View {
         // obalka
         NavigationStack {
@@ -32,9 +34,14 @@ struct MushroomListView: View {
                     } label: {
                         Image(systemName: "plus.circle")
                     }
-//                    NavigationLink(destination: MushroomListView()) {
-//                        Label("Add Item", systemImage: "plus")
-//                    }
+                }
+                
+                ToolbarItem(placement: .topBarLeading){
+                    Button {
+                        authManager.logout()
+                    } label: {
+                        Text("Log out")
+                    }
                 }
             }
         }
