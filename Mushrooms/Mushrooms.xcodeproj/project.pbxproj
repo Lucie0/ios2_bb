@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		883519572ACFF05A00D3EFD3 /* Toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 883519562ACFF05900D3EFD3 /* Toast.swift */; };
+		8835195A2ACFF20000D3EFD3 /* Toast in Frameworks */ = {isa = PBXBuildFile; productRef = 883519592ACFF20000D3EFD3 /* Toast */; };
 		B85AC8212ACC324F00A9846C /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85AC8202ACC324F00A9846C /* AuthManager.swift */; };
 		B85AC8252ACC37FB00A9846C /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85AC8242ACC37FB00A9846C /* LoginView.swift */; };
 		B85AC8272ACC3C1600A9846C /* RealmLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B85AC8262ACC3C1600A9846C /* RealmLoadingView.swift */; };
@@ -24,6 +26,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		883519562ACFF05900D3EFD3 /* Toast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Toast.swift; sourceTree = "<group>"; };
 		B85AC8202ACC324F00A9846C /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
 		B85AC8242ACC37FB00A9846C /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		B85AC8262ACC3C1600A9846C /* RealmLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmLoadingView.swift; sourceTree = "<group>"; };
@@ -44,6 +47,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8835195A2ACFF20000D3EFD3 /* Toast in Frameworks */,
 				B8A24EC12AC2F27300F165A1 /* RealmSwift in Frameworks */,
 				B8A24EBF2AC2F27300F165A1 /* Realm in Frameworks */,
 			);
@@ -52,6 +56,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		883519552ACFF04300D3EFD3 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				883519562ACFF05900D3EFD3 /* Toast.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
 		B85AC81F2ACC323500A9846C /* Login */ = {
 			isa = PBXGroup;
 			children = (
@@ -79,6 +91,7 @@
 		B8A24EAE2AC2F1D600F165A1 /* Mushrooms */ = {
 			isa = PBXGroup;
 			children = (
+				883519552ACFF04300D3EFD3 /* Extensions */,
 				B85AC81F2ACC323500A9846C /* Login */,
 				B8A24EC72AC2F72200F165A1 /* Views */,
 				B8A24EC22AC2F36800F165A1 /* Model */,
@@ -138,6 +151,7 @@
 			packageProductDependencies = (
 				B8A24EBE2AC2F27300F165A1 /* Realm */,
 				B8A24EC02AC2F27300F165A1 /* RealmSwift */,
+				883519592ACFF20000D3EFD3 /* Toast */,
 			);
 			productName = Mushrooms;
 			productReference = B8A24EAC2AC2F1D600F165A1 /* Mushrooms.app */;
@@ -169,6 +183,7 @@
 			mainGroup = B8A24EA32AC2F1D600F165A1;
 			packageReferences = (
 				B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */,
+				883519582ACFF20000D3EFD3 /* XCRemoteSwiftPackageReference "toast-swift" */,
 			);
 			productRefGroup = B8A24EAD2AC2F1D600F165A1 /* Products */;
 			projectDirPath = "";
@@ -204,6 +219,7 @@
 				B8A24ECB2AC2FC8D00F165A1 /* AddMushroomView.swift in Sources */,
 				B8A24EB02AC2F1D600F165A1 /* MushroomsApp.swift in Sources */,
 				B8A24ECD2AC2FFDB00F165A1 /* MushroomDetailView.swift in Sources */,
+				883519572ACFF05A00D3EFD3 /* Toast.swift in Sources */,
 				B8A24EC62AC2F51800F165A1 /* Location.swift in Sources */,
 				B8A24EC42AC2F38400F165A1 /* Mushroom.swift in Sources */,
 			);
@@ -411,6 +427,14 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
+		883519582ACFF20000D3EFD3 /* XCRemoteSwiftPackageReference "toast-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/BastiaanJansen/toast-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
 		B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/realm/realm-swift.git";
@@ -422,6 +446,11 @@
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
+		883519592ACFF20000D3EFD3 /* Toast */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 883519582ACFF20000D3EFD3 /* XCRemoteSwiftPackageReference "toast-swift" */;
+			productName = Toast;
+		};
 		B8A24EBE2AC2F27300F165A1 /* Realm */ = {
 			isa = XCSwiftPackageProductDependency;
 			package = B8A24EBD2AC2F27300F165A1 /* XCRemoteSwiftPackageReference "realm-swift" */;

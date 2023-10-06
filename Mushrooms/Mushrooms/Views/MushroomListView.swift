@@ -7,6 +7,7 @@
 
 import SwiftUI
 import RealmSwift
+import Toast
 
 //preview: Option + Command + Enter
 
@@ -15,6 +16,8 @@ struct MushroomListView: View {
     var mushrooms
     
     @StateObject var authManager = AuthManager()
+    
+    let toast = Toast.text("Log out was succesfull")
     
     var body: some View {
         // obalka
@@ -39,6 +42,7 @@ struct MushroomListView: View {
                 ToolbarItem(placement: .topBarLeading){
                     Button {
                         authManager.logout()
+                        toast.show()
                     } label: {
                         Text("Log out")
                     }
@@ -91,3 +95,4 @@ struct MushroomRow: View {
     return MushroomListView()
         .environment(\.realm, realm) // do globalni promenne realm uloz realm -> receni, ze chci pracovat s tou miniDB
 }
+

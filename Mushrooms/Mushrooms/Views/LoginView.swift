@@ -18,7 +18,9 @@ struct LoginView: View {
                     .textFieldStyle(.roundedBorder)
                     .padding()
 
-                SecureField("Password", text: $authManager.password)
+                SecureField("Password", text: $authManager.password, onCommit: {
+                    authManager.login()
+                })
                     .textFieldStyle(.roundedBorder)
                     .padding()
                 

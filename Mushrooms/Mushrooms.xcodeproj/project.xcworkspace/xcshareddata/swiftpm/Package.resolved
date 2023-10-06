@@ -17,6 +17,15 @@
         "branch" : "master",
         "revision" : "9e1358bebf2c9e12e67c8b78a46f1ac7aff1f4fe"
       }
+    },
+    {
+      "identity" : "toast-swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/BastiaanJansen/toast-swift",
+      "state" : {
+        "revision" : "a24a15677179e66be1a8b45f4c6b21001fbb6ab2",
+        "version" : "2.0.0"
+      }
     }
   ],
   "version" : 2
