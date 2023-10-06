@@ -91,14 +91,14 @@
 		B8A24EAE2AC2F1D600F165A1 /* Mushrooms */ = {
 			isa = PBXGroup;
 			children = (
+				B8A24EB32AC2F1D700F165A1 /* Assets.xcassets */,
+				B8A24EB12AC2F1D600F165A1 /* ContentView.swift */,
+				B8A24EAF2AC2F1D600F165A1 /* MushroomsApp.swift */,
+				B8A24EB52AC2F1D700F165A1 /* Preview Content */,
 				883519552ACFF04300D3EFD3 /* Extensions */,
 				B85AC81F2ACC323500A9846C /* Login */,
-				B8A24EC72AC2F72200F165A1 /* Views */,
 				B8A24EC22AC2F36800F165A1 /* Model */,
-				B8A24EAF2AC2F1D600F165A1 /* MushroomsApp.swift */,
-				B8A24EB12AC2F1D600F165A1 /* ContentView.swift */,
-				B8A24EB32AC2F1D700F165A1 /* Assets.xcassets */,
-				B8A24EB52AC2F1D700F165A1 /* Preview Content */,
+				B8A24EC72AC2F72200F165A1 /* Views */,
 			);
 			path = Mushrooms;
 			sourceTree = "<group>";
@@ -114,8 +114,8 @@
 		B8A24EC22AC2F36800F165A1 /* Model */ = {
 			isa = PBXGroup;
 			children = (
-				B8A24EC32AC2F38400F165A1 /* Mushroom.swift */,
 				B8A24EC52AC2F51800F165A1 /* Location.swift */,
+				B8A24EC32AC2F38400F165A1 /* Mushroom.swift */,
 			);
 			path = Model;
 			sourceTree = "<group>";
@@ -123,10 +123,10 @@
 		B8A24EC72AC2F72200F165A1 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				B8A24EC82AC2F74F00F165A1 /* MushroomListView.swift */,
-				B8A24ECC2AC2FFDB00F165A1 /* MushroomDetailView.swift */,
 				B8A24ECA2AC2FC8D00F165A1 /* AddMushroomView.swift */,
 				B85AC8242ACC37FB00A9846C /* LoginView.swift */,
+				B8A24ECC2AC2FFDB00F165A1 /* MushroomDetailView.swift */,
+				B8A24EC82AC2F74F00F165A1 /* MushroomListView.swift */,
 				B85AC8262ACC3C1600A9846C /* RealmLoadingView.swift */,
 			);
 			path = Views;
