@@ -39,7 +39,7 @@ struct MushroomDetailView: View {
         .toolbar {
             ToolbarItem {
                 Button {
-                    
+                    // pridat do oblibenych
                 } label: {
                     Image(systemName: "heart")
                 }
