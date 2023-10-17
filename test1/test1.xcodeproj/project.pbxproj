@@ -1,0 +1,442 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B8D174602ADE9F7D0081D29D /* test1App.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D1745F2ADE9F7D0081D29D /* test1App.swift */; };
+		B8D174622ADE9F7D0081D29D /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D174612ADE9F7D0081D29D /* ContentView.swift */; };
+		B8D174642ADE9F7D0081D29D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B8D174632ADE9F7D0081D29D /* Assets.xcassets */; };
+		B8D174672ADE9F7D0081D29D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B8D174662ADE9F7D0081D29D /* Preview Assets.xcassets */; };
+		B8D1746F2ADEA0020081D29D /* Realm in Frameworks */ = {isa = PBXBuildFile; productRef = B8D1746E2ADEA0020081D29D /* Realm */; };
+		B8D174712ADEA0020081D29D /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B8D174702ADEA0020081D29D /* RealmSwift */; };
+		B8D174742ADEA0AE0081D29D /* PlacesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D174732ADEA0AE0081D29D /* PlacesListView.swift */; };
+		B8D174762ADEA0B90081D29D /* AddPlaceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D174752ADEA0B90081D29D /* AddPlaceView.swift */; };
+		B8D174792ADEA1410081D29D /* MyTextField.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D174782ADEA1410081D29D /* MyTextField.swift */; };
+		B8D1747C2ADEA1AE0081D29D /* Measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D1747B2ADEA1AE0081D29D /* Measurement.swift */; };
+		B8D1747E2ADEA26B0081D29D /* RealmLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D1747D2ADEA26B0081D29D /* RealmLoadingView.swift */; };
+		B8D174802ADEA37A0081D29D /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D1747F2ADEA37A0081D29D /* LoginView.swift */; };
+		B8D174832ADEA8140081D29D /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8D174822ADEA8140081D29D /* AuthManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B8D1745C2ADE9F7D0081D29D /* test1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = test1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8D1745F2ADE9F7D0081D29D /* test1App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = test1App.swift; sourceTree = "<group>"; };
+		B8D174612ADE9F7D0081D29D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B8D174632ADE9F7D0081D29D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B8D174662ADE9F7D0081D29D /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		B8D174732ADEA0AE0081D29D /* PlacesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlacesListView.swift; sourceTree = "<group>"; };
+		B8D174752ADEA0B90081D29D /* AddPlaceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddPlaceView.swift; sourceTree = "<group>"; };
+		B8D174782ADEA1410081D29D /* MyTextField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyTextField.swift; sourceTree = "<group>"; };
+		B8D1747B2ADEA1AE0081D29D /* Measurement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Measurement.swift; sourceTree = "<group>"; };
+		B8D1747D2ADEA26B0081D29D /* RealmLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmLoadingView.swift; sourceTree = "<group>"; };
+		B8D1747F2ADEA37A0081D29D /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B8D174822ADEA8140081D29D /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B8D174592ADE9F7D0081D29D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8D174712ADEA0020081D29D /* RealmSwift in Frameworks */,
+				B8D1746F2ADEA0020081D29D /* Realm in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B8D174532ADE9F7D0081D29D = {
+			isa = PBXGroup;
+			children = (
+				B8D1745E2ADE9F7D0081D29D /* test1 */,
+				B8D1745D2ADE9F7D0081D29D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B8D1745D2ADE9F7D0081D29D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B8D1745C2ADE9F7D0081D29D /* test1.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B8D1745E2ADE9F7D0081D29D /* test1 */ = {
+			isa = PBXGroup;
+			children = (
+				B8D174812ADEA80B0081D29D /* Login */,
+				B8D1745F2ADE9F7D0081D29D /* test1App.swift */,
+				B8D174612ADE9F7D0081D29D /* ContentView.swift */,
+				B8D1747A2ADEA1950081D29D /* Model */,
+				B8D174772ADEA12A0081D29D /* Component */,
+				B8D174722ADEA09B0081D29D /* Views */,
+				B8D174632ADE9F7D0081D29D /* Assets.xcassets */,
+				B8D174652ADE9F7D0081D29D /* Preview Content */,
+			);
+			path = test1;
+			sourceTree = "<group>";
+		};
+		B8D174652ADE9F7D0081D29D /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				B8D174662ADE9F7D0081D29D /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B8D174722ADEA09B0081D29D /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B8D174732ADEA0AE0081D29D /* PlacesListView.swift */,
+				B8D174752ADEA0B90081D29D /* AddPlaceView.swift */,
+				B8D1747D2ADEA26B0081D29D /* RealmLoadingView.swift */,
+				B8D1747F2ADEA37A0081D29D /* LoginView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B8D174772ADEA12A0081D29D /* Component */ = {
+			isa = PBXGroup;
+			children = (
+				B8D174782ADEA1410081D29D /* MyTextField.swift */,
+			);
+			path = Component;
+			sourceTree = "<group>";
+		};
+		B8D1747A2ADEA1950081D29D /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				B8D1747B2ADEA1AE0081D29D /* Measurement.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		B8D174812ADEA80B0081D29D /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				B8D174822ADEA8140081D29D /* AuthManager.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B8D1745B2ADE9F7D0081D29D /* test1 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8D1746A2ADE9F7D0081D29D /* Build configuration list for PBXNativeTarget "test1" */;
+			buildPhases = (
+				B8D174582ADE9F7D0081D29D /* Sources */,
+				B8D174592ADE9F7D0081D29D /* Frameworks */,
+				B8D1745A2ADE9F7D0081D29D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = test1;
+			packageProductDependencies = (
+				B8D1746E2ADEA0020081D29D /* Realm */,
+				B8D174702ADEA0020081D29D /* RealmSwift */,
+			);
+			productName = test1;
+			productReference = B8D1745C2ADE9F7D0081D29D /* test1.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B8D174542ADE9F7D0081D29D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B8D1745B2ADE9F7D0081D29D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = B8D174572ADE9F7D0081D29D /* Build configuration list for PBXProject "test1" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B8D174532ADE9F7D0081D29D;
+			packageReferences = (
+				B8D1746D2ADEA0020081D29D /* XCRemoteSwiftPackageReference "realm-swift" */,
+			);
+			productRefGroup = B8D1745D2ADE9F7D0081D29D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B8D1745B2ADE9F7D0081D29D /* test1 */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8D1745A2ADE9F7D0081D29D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8D174672ADE9F7D0081D29D /* Preview Assets.xcassets in Resources */,
+				B8D174642ADE9F7D0081D29D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B8D174582ADE9F7D0081D29D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B8D174792ADEA1410081D29D /* MyTextField.swift in Sources */,
+				B8D174832ADEA8140081D29D /* AuthManager.swift in Sources */,
+				B8D174622ADE9F7D0081D29D /* ContentView.swift in Sources */,
+				B8D1747C2ADEA1AE0081D29D /* Measurement.swift in Sources */,
+				B8D174742ADEA0AE0081D29D /* PlacesListView.swift in Sources */,
+				B8D174762ADEA0B90081D29D /* AddPlaceView.swift in Sources */,
+				B8D174602ADE9F7D0081D29D /* test1App.swift in Sources */,
+				B8D174802ADEA37A0081D29D /* LoginView.swift in Sources */,
+				B8D1747E2ADEA26B0081D29D /* RealmLoadingView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B8D174682ADE9F7D0081D29D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B8D174692ADE9F7D0081D29D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B8D1746B2ADE9F7D0081D29D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"test1/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.pef.test1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B8D1746C2ADE9F7D0081D29D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"test1/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = cz.mendelu.pef.test1;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B8D174572ADE9F7D0081D29D /* Build configuration list for PBXProject "test1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8D174682ADE9F7D0081D29D /* Debug */,
+				B8D174692ADE9F7D0081D29D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B8D1746A2ADE9F7D0081D29D /* Build configuration list for PBXNativeTarget "test1" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8D1746B2ADE9F7D0081D29D /* Debug */,
+				B8D1746C2ADE9F7D0081D29D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B8D1746D2ADEA0020081D29D /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B8D1746E2ADEA0020081D29D /* Realm */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8D1746D2ADEA0020081D29D /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = Realm;
+		};
+		B8D174702ADEA0020081D29D /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B8D1746D2ADEA0020081D29D /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B8D174542ADE9F7D0081D29D /* Project object */;
+}
