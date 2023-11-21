@@ -12,6 +12,8 @@
 		582D65832B0BBDAC0063A447 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 582D65822B0BBDAC0063A447 /* Assets.xcassets */; };
 		582D65862B0BBDAC0063A447 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 582D65852B0BBDAC0063A447 /* Preview Assets.xcassets */; };
 		582D658D2B0BBDCF0063A447 /* Emojis.swift in Sources */ = {isa = PBXBuildFile; fileRef = 582D658C2B0BBDCF0063A447 /* Emojis.swift */; };
+		B82DF6B62B0CD52A00263FD8 /* EmojiLoadingScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82DF6B52B0CD52A00263FD8 /* EmojiLoadingScene.swift */; };
+		B82DF6B82B0CDF7A00263FD8 /* EmojiLoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B82DF6B72B0CDF7A00263FD8 /* EmojiLoadingView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -21,6 +23,8 @@
 		582D65822B0BBDAC0063A447 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		582D65852B0BBDAC0063A447 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		582D658C2B0BBDCF0063A447 /* Emojis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emojis.swift; sourceTree = "<group>"; };
+		B82DF6B52B0CD52A00263FD8 /* EmojiLoadingScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiLoadingScene.swift; sourceTree = "<group>"; };
+		B82DF6B72B0CDF7A00263FD8 /* EmojiLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmojiLoadingView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,7 +58,9 @@
 			isa = PBXGroup;
 			children = (
 				582D657E2B0BBDAB0063A447 /* SampleAnimationsAppApp.swift */,
+				B82DF6B52B0CD52A00263FD8 /* EmojiLoadingScene.swift */,
 				582D65802B0BBDAB0063A447 /* ContentView.swift */,
+				B82DF6B72B0CDF7A00263FD8 /* EmojiLoadingView.swift */,
 				582D658C2B0BBDCF0063A447 /* Emojis.swift */,
 				582D65822B0BBDAC0063A447 /* Assets.xcassets */,
 				582D65842B0BBDAC0063A447 /* Preview Content */,
@@ -141,7 +147,9 @@
 			buildActionMask = 2147483647;
 			files = (
 				582D658D2B0BBDCF0063A447 /* Emojis.swift in Sources */,
+				B82DF6B82B0CDF7A00263FD8 /* EmojiLoadingView.swift in Sources */,
 				582D65812B0BBDAB0063A447 /* ContentView.swift in Sources */,
+				B82DF6B62B0CD52A00263FD8 /* EmojiLoadingScene.swift in Sources */,
 				582D657F2B0BBDAB0063A447 /* SampleAnimationsAppApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -6,8 +6,12 @@
 //
 
 import Foundation
-
-enum Emojis: String, CaseIterable {
+// casiterable -- abychom se pres ne mohli iterovat
+enum Emojis: String, CaseIterable, Identifiable {
+    var id: String {
+        rawValue
+    }
+    
     case rick = "Emojis/rick"
     case morty = "Emojis/morty"
     case pickle = "Emojis/pickle"
