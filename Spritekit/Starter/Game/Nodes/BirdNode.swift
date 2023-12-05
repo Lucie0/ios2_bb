@@ -18,6 +18,7 @@ final class BirdNode: SKSpriteNode {
         super.init(texture: textures.first, color: .clear, size: textures.first?.size() ?? .zero)
         
         zPosition = Layer.bird
+        name = NodeName.bird
         
         // restore -- znovuobnoveni animace
         run(.repeatForever(.animate(with: textures, timePerFrame: 0.1, resize: false, restore: true)))
@@ -28,6 +29,7 @@ final class BirdNode: SKSpriteNode {
         
         physicsBody?.categoryBitMask = Physics.CategoryBitMask.bird
         physicsBody?.collisionBitMask = Physics.CollisionBitMask.bird
+        physicsBody?.contactTestBitMask = Physics.ContactTestBitMask.bird
         
 //        physicsBody?.affectedByGravity = false
 //        physicsBody?.isDynamic = false

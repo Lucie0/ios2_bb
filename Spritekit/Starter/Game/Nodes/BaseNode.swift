@@ -14,6 +14,7 @@ final class BaseNode: SKSpriteNode {
         super.init(texture: texture, color: .clear, size: texture.size())
         
         zPosition = Layer.base
+        name = NodeName.base
         
         // physics
         physicsBody = SKPhysicsBody(rectangleOf: texture.size(), center: CGPoint(x: size.width/2, y: size.height/2))

@@ -17,6 +17,10 @@
 		59B14C702B0383FE0086B043 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B14C6F2B0383FE0086B043 /* AppDelegate.swift */; };
 		59B14C722B0385A30086B043 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 59B14C712B0385A30086B043 /* LaunchScreen.storyboard */; };
 		59CFCF742B0285A1001450E3 /* flappyFont.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 59CFCF702B027677001450E3 /* flappyFont.ttf */; };
+		B805AC962B1F492C00D99E2E /* PipeNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B805AC952B1F492C00D99E2E /* PipeNode.swift */; };
+		B805AC992B1F590E00D99E2E /* GameStateRunning.swift in Sources */ = {isa = PBXBuildFile; fileRef = B805AC982B1F590E00D99E2E /* GameStateRunning.swift */; };
+		B805AC9B2B1F59AF00D99E2E /* GameStateFinished.swift in Sources */ = {isa = PBXBuildFile; fileRef = B805AC9A2B1F59AF00D99E2E /* GameStateFinished.swift */; };
+		B805AC9D2B1F5C1900D99E2E /* NodeName.swift in Sources */ = {isa = PBXBuildFile; fileRef = B805AC9C2B1F5C1900D99E2E /* NodeName.swift */; };
 		B8EF88012B1610BB003685B5 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8EF88002B1610BB003685B5 /* GameScene.swift */; };
 		B8EF88042B16116B003685B5 /* BackgroundNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8EF88032B16116B003685B5 /* BackgroundNode.swift */; };
 		B8EF88062B16135F003685B5 /* BaseNode.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8EF88052B16135F003685B5 /* BaseNode.swift */; };
@@ -40,6 +44,10 @@
 		59B14C712B0385A30086B043 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
 		59CFCF702B027677001450E3 /* flappyFont.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = flappyFont.ttf; sourceTree = "<group>"; };
 		59CFCF732B028570001450E3 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		B805AC952B1F492C00D99E2E /* PipeNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipeNode.swift; sourceTree = "<group>"; };
+		B805AC982B1F590E00D99E2E /* GameStateRunning.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStateRunning.swift; sourceTree = "<group>"; };
+		B805AC9A2B1F59AF00D99E2E /* GameStateFinished.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameStateFinished.swift; sourceTree = "<group>"; };
+		B805AC9C2B1F5C1900D99E2E /* NodeName.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NodeName.swift; sourceTree = "<group>"; };
 		B8EF88002B1610BB003685B5 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
 		B8EF88032B16116B003685B5 /* BackgroundNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackgroundNode.swift; sourceTree = "<group>"; };
 		B8EF88052B16135F003685B5 /* BaseNode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseNode.swift; sourceTree = "<group>"; };
@@ -112,9 +120,20 @@
 			path = Sounds;
 			sourceTree = "<group>";
 		};
+		B805AC972B1F58F600D99E2E /* GameState */ = {
+			isa = PBXGroup;
+			children = (
+				B805AC982B1F590E00D99E2E /* GameStateRunning.swift */,
+				B805AC9A2B1F59AF00D99E2E /* GameStateFinished.swift */,
+				B805AC9C2B1F5C1900D99E2E /* NodeName.swift */,
+			);
+			path = GameState;
+			sourceTree = "<group>";
+		};
 		B8EF87FF2B1610AF003685B5 /* Game */ = {
 			isa = PBXGroup;
 			children = (
+				B805AC972B1F58F600D99E2E /* GameState */,
 				B8EF88002B1610BB003685B5 /* GameScene.swift */,
 				B8EF88022B161153003685B5 /* Nodes */,
 				B8EF88092B16163B003685B5 /* Layer.swift */,
@@ -131,6 +150,7 @@
 				B8EF88032B16116B003685B5 /* BackgroundNode.swift */,
 				B8EF88052B16135F003685B5 /* BaseNode.swift */,
 				B8EF88072B16144E003685B5 /* GetReadyNode.swift */,
+				B805AC952B1F492C00D99E2E /* PipeNode.swift */,
 			);
 			path = Nodes;
 			sourceTree = "<group>";
@@ -210,13 +230,17 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B805AC9D2B1F5C1900D99E2E /* NodeName.swift in Sources */,
+				B805AC992B1F590E00D99E2E /* GameStateRunning.swift in Sources */,
 				B8EF88102B162179003685B5 /* TopNode.swift in Sources */,
+				B805AC962B1F492C00D99E2E /* PipeNode.swift in Sources */,
 				59B14C702B0383FE0086B043 /* AppDelegate.swift in Sources */,
 				59B14C6E2B0381A20086B043 /* GameViewController.swift in Sources */,
 				B8EF880C2B1616CC003685B5 /* BirdNode.swift in Sources */,
 				B8EF88062B16135F003685B5 /* BaseNode.swift in Sources */,
 				B8EF880A2B16163B003685B5 /* Layer.swift in Sources */,
 				B8EF88082B16144E003685B5 /* GetReadyNode.swift in Sources */,
+				B805AC9B2B1F59AF00D99E2E /* GameStateFinished.swift in Sources */,
 				B8EF88012B1610BB003685B5 /* GameScene.swift in Sources */,
 				B8EF880E2B161A5E003685B5 /* Physics.swift in Sources */,
 				590415DE2B00BCFC00B50C37 /* Assets.swift in Sources */,
