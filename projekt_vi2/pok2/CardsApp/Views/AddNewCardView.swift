@@ -11,19 +11,19 @@ import RealmSwift
 struct AddNewCardView: View {
     @ObservedResults(Card.self)
     var cards
-    
-    let dateF = DateFormatter()
-    
+        
     @Environment(\.presentationMode) var presentationMode
+    
     @State var errorsEnabled = false
     
     @State private var date = Date()
-    
     @State var dateIsPresented = false
     
     @State var type: String = ""
     @State var note = ""
     @State var dateTill = ""
+    
+    @StateObject var viewModel = AddNewCardVM()
     
     var body: some View {
         Form {
@@ -91,14 +91,34 @@ struct AddNewCardView: View {
                         let card = Card()
                         card.type = type
                         card.note = note
-//                        card.dateTill = date.formatted(date: .numeric, time: .omitted)
+                        //                        card.dateTill = date.formatted(date: .numeric, time: .omitted)
                         
                         // date to string
-//                        dateF.dateFormat = "dd.MM.yyyy"
-//                        card.dateTill = dateF.string(from: date)
+                        //                        dateF.dateFormat = "dd.MM.yyyy"
+                        //                        card.dateTill = dateF.string(from: date)
                         
                         card.dateTill = date
                         $cards.append(card)
+                        
+                        // naplanovani pul roku dopredu
+                        viewModel.scheduleNotification(
+                            expiryDate: card.dateTill,
+                            repeats: false,
+                            cardID: card.id,
+                            cardType: card.type,
+                            expiryDateStr: MyFormatter().itemFormatter.string(from: card.dateTill),
+                            timeInterval: -1,
+                            offsetToNotificate: -6*30*24*3600)
+                        
+                        // naplanovani o mesic dopredu
+                        viewModel.scheduleNotification(
+                            expiryDate: card.dateTill,
+                            repeats: false,
+                            cardID: card.id,
+                            cardType: card.type,
+                            expiryDateStr: MyFormatter().itemFormatter.string(from: card.dateTill),
+                            timeInterval: -1,
+                            offsetToNotificate: -1*30*24*3600)
                         
                         self.presentationMode.wrappedValue.dismiss()
                     } else {

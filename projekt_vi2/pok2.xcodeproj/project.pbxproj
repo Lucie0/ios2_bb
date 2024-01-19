@@ -28,6 +28,7 @@
 		88A635792B59476D00EB23A5 /* DetailOfCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A635782B59476D00EB23A5 /* DetailOfCardView.swift */; };
 		88A6357B2B59477800EB23A5 /* AddNewCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A6357A2B59477800EB23A5 /* AddNewCardView.swift */; };
 		88A6357D2B5ABB8400EB23A5 /* MyFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A6357C2B5ABB8400EB23A5 /* MyFormatter.swift */; };
+		88A635822B5AE23800EB23A5 /* AddNewCardVM.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A635812B5AE23800EB23A5 /* AddNewCardVM.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -62,6 +63,7 @@
 		88A635782B59476D00EB23A5 /* DetailOfCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailOfCardView.swift; sourceTree = "<group>"; };
 		88A6357A2B59477800EB23A5 /* AddNewCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNewCardView.swift; sourceTree = "<group>"; };
 		88A6357C2B5ABB8400EB23A5 /* MyFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyFormatter.swift; sourceTree = "<group>"; };
+		88A635812B5AE23800EB23A5 /* AddNewCardVM.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddNewCardVM.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -187,6 +189,7 @@
 				88A635762B59462800EB23A5 /* ListOfCardsView.swift */,
 				88A635782B59476D00EB23A5 /* DetailOfCardView.swift */,
 				88A6357A2B59477800EB23A5 /* AddNewCardView.swift */,
+				88A635812B5AE23800EB23A5 /* AddNewCardVM.swift */,
 			);
 			path = Views;
 			sourceTree = "<group>";
@@ -304,6 +307,7 @@
 				88A635722B59451600EB23A5 /* Card.swift in Sources */,
 				88944A052B3CD37D002A3009 /* AuthManager.swift in Sources */,
 				88944A012B3CBAE9002A3009 /* RealmLoadingView.swift in Sources */,
+				88A635822B5AE23800EB23A5 /* AddNewCardVM.swift in Sources */,
 				88A635752B5945C800EB23A5 /* MyContentView.swift in Sources */,
 				889449F42B3CA845002A3009 /* ListOfPeopleView.swift in Sources */,
 				889449FD2B3CAD94002A3009 /* PersonDetailView.swift in Sources */,

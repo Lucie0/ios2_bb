@@ -36,15 +36,26 @@ struct ListOfCardsView: View {
 //                    }
                 }
             }
+            .onAppear(){
+                
+                // request for user permission
+                UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .badge, .sound]) { success, error in
+                            if success {
+                                print("All set!")
+                            } else if let error = error {
+                                print(error.localizedDescription)
+                            }
+                        }
+            }
         }
     }
     
     func getColor(card: Card) -> Color {
-        let strDate = MyFormatter().itemFormatter.string(from: card.dateTill)
+//        let strDate = MyFormatter().itemFormatter.string(from: card.dateTill)
 //        print("str: \(strDate)")
 
-        
-        let date = card.dateTill.formatted(date: .numeric, time: .omitted)
+//        
+//        let date = card.dateTill.formatted(date: .numeric, time: .omitted)
         
 //        print(date)
 //        print(Date.now.addingTimeInterval(3 * 30 * 24 * 3600))
