@@ -7,8 +7,8 @@
 
 import SwiftUI
 import RealmSwift
-
-
+import CoreML
+import Vision
 
 struct ListOfCardsView: View {
     @ObservedResults(Card.self, sortDescriptor: SortDescriptor(keyPath: "dateTill", ascending: true))
@@ -20,14 +20,17 @@ struct ListOfCardsView: View {
                 ForEach(cards){ c in
                     CardRow(card: c)
                         .listRowBackground(getColor(card: c))
+                        
                 }
             }
+            .accessibilityIdentifier("ListView_LIST")
             .listRowSpacing(CGFloat(15.0))
             .navigationTitle("Cards")
             .toolbar {
                 ToolbarItem(){
                     
                     NavigationLink("New card", destination: AddNewCardView(cards: $cards))
+                        .accessibilityIdentifier("ListView_BTN_new_card")
 //
 //                    Button {
 //                        $cards.append(Card())
@@ -51,6 +54,8 @@ struct ListOfCardsView: View {
     }
     
     func getColor(card: Card) -> Color {
+//        print(model)
+
 //        let strDate = MyFormatter().itemFormatter.string(from: card.dateTill)
 //        print("str: \(strDate)")
 
@@ -77,16 +82,18 @@ struct CardRow: View {
     
     var body: some View {
         
-        VStack(alignment: .leading) {
-            HStack{
-                Text(card.type)
-                    .font(.title2)
-            }
-            
-            HStack {
-                Text(card.note)
-                Spacer()
-                Text(MyFormatter().itemFormatter.string(from: card.dateTill))
+        NavigationLink(destination: DetailOfCardView(card: card)){
+            VStack(alignment: .leading) {
+                HStack{
+                    Text(card.type)
+                        .font(.title2)
+                }
+                
+                HStack {
+                    Text(card.note)
+                    Spacer()
+                    Text(MyFormatter().itemFormatter.string(from: card.dateTill))
+                }
             }
         }
     }

@@ -16,7 +16,7 @@ struct LoginView: View {
         
         if let errorMessage = auth.errorMessage {
             Text(errorMessage)
-                .foregroundStyle(.red)
+//              todo  .foregroundStyle(.red)
         }
         
         if auth.isLoading {

@@ -19,4 +19,14 @@ class MyFormatter : ObservableObject {
         return dateFormatter
     }()
     
+    let isicFormatter: DateFormatter = {
+        let dateFormatter = DateFormatter()
+        //        formatter.dateStyle = .short
+        //        formatter.timeStyle = .medium
+        dateFormatter.dateFormat = "dd/MM/yyyy"
+        dateFormatter.timeZone = TimeZone.current
+        dateFormatter.locale = Locale.current
+        return dateFormatter
+    }()
+    
 }
