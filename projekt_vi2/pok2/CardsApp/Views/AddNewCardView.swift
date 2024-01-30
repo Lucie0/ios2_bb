@@ -89,7 +89,7 @@ struct AddNewCardView: View {
                     Text("Date till")
                 } footer: {
                     if (date < .now && errorsEnabled){
-                        Text("Date must be in future")
+                        Text("Date should be in future")
                             .font(.caption)
                             .foregroundStyle(.red)
                     }
@@ -121,6 +121,7 @@ struct AddNewCardView: View {
         }
         // end photo
         .toolbar {
+            
             ToolbarItem {
                 Button {
                     if (type != "" && date > Date.now) {

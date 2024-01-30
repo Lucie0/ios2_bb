@@ -21,9 +21,8 @@ final class FormatterUnitTests: XCTestCase {
     
     func testFormatter(){
         let today = Date.now
-        let stringToday = "29.01.2024"
+        let stringToday = "30.01.2024"
         
         XCTAssertEqual(stringToday, formatter.itemFormatter.string(from: today))
-        
     }
 }

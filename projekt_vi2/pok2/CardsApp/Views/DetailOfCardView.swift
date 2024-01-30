@@ -61,7 +61,7 @@ struct DetailOfCardView: View {
                     Text("Date till")
                 } footer: {
                     if (date < .now && errorsEnabled){
-                        Text("Date must be in future")
+                        Text("Date should be in future")
                             .font(.caption)
                             .foregroundStyle(.red)
                     }
@@ -71,7 +71,7 @@ struct DetailOfCardView: View {
                 if (dateIsPresented) {
                     DatePicker(
                         "Start Date",
-                        selection: $date,
+                        selection: $card.dateTill,
                         displayedComponents: [.date]
                     )
                     .datePickerStyle(.graphical)

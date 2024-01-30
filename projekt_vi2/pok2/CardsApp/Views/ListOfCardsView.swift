@@ -14,6 +14,8 @@ struct ListOfCardsView: View {
     @ObservedResults(Card.self, sortDescriptor: SortDescriptor(keyPath: "dateTill", ascending: true))
     var cards
     
+    @State private var showingPopover = false
+    
     var body: some View {
         NavigationStack {
             List{
@@ -27,7 +29,18 @@ struct ListOfCardsView: View {
             .listRowSpacing(CGFloat(15.0))
             .navigationTitle("Cards")
             .toolbar {
-                ToolbarItem(){
+                ToolbarItemGroup(){
+                    Button {
+                        showingPopover.toggle()
+                    } label: {
+                        Image(systemName: "info.circle")
+                    }
+                    
+                    .background(Color.clear, in: Capsule())
+//                    .padding()
+//                    .clipShape(RoundedRectangle(cornerRadius: 15.0, style: .continuous))
+//                    .border(Color.blue)
+//                    .cornerRadius(15.0)
                     
                     NavigationLink("New card", destination: AddNewCardView(cards: $cards))
                         .accessibilityIdentifier("ListView_BTN_new_card")
@@ -37,6 +50,13 @@ struct ListOfCardsView: View {
 //                    } label: {
 //                        Image(systemName: "plus.circle")
 //                    }
+                }
+            }
+            .popover(isPresented: $showingPopover) {
+                VStack(alignment: .leading, spacing: 10.0) {
+                    InfoRow(color: .red, text: "Less than month left")
+                    InfoRow(color: .yellow, text: "Less than 6 months left")
+                    InfoRow(color: .green, text: "More than 6 months left")
                 }
             }
             .onAppear(){
@@ -68,7 +88,6 @@ struct ListOfCardsView: View {
         // na mesic dopredu, na sec
         if (card.dateTill < .now.addingTimeInterval(1 * 31 * 24 * 3600)) {
             return Color.red
-            
         } else if (card.dateTill < .now.addingTimeInterval(6 * 31 * 24 * 3600)) { // na sest mesicu dopredu
             return Color.yellow
         } else { // jinak
@@ -96,6 +115,22 @@ struct CardRow: View {
                 }
             }
         }
+    }
+}
+
+struct InfoRow: View {
+    var color: Color
+    var text: String
+    
+    var body: some View {
+        
+        HStack() {
+            Circle()
+                .fill(color)
+                .frame(width: 20, height: 20)
+            Text(text)
+        }
+        
     }
 }
 
