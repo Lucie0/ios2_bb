@@ -52,9 +52,9 @@ struct AddNewCardView: View {
         NavigationView{
             
             Form {
-//                Text(recognizedText.applyingTransform(.stripDiacritics, reverse: false)!)
-//                Text(type)
-//                Text(dateTill)
+                Text(recognizedText.applyingTransform(.stripDiacritics, reverse: false)!)
+                Text(type)
+                Text(dateTill)
 
                 Section {
                     TextField("", text: $type)

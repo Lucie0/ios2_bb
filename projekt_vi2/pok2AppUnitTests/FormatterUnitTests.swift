@@ -19,10 +19,24 @@ final class FormatterUnitTests: XCTestCase {
         formatter = nil
     }
     
-    func testFormatter(){
+    func testFormatterItem(){
         let today = Date.now
         let stringToday = "30.01.2024"
         
         XCTAssertEqual(stringToday, formatter.itemFormatter.string(from: today))
+    }
+    
+    func testFormatterISIC(){
+        let today = Date.now
+        let stringToday = "30/01/2024"
+        
+        XCTAssertEqual(stringToday, formatter.isicFormatter.string(from: today))
+    }
+    
+    func testFormatterPayCard(){
+        let today = Date.now
+        let stringToday = "01/24"
+        
+        XCTAssertEqual(stringToday, formatter.payCardFormatter.string(from: today))
     }
 }

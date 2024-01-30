@@ -14,7 +14,6 @@
 		88477E502B67D7990038AD89 /* ListViewUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88477E4F2B67D7990038AD89 /* ListViewUITests.swift */; };
 		88477E582B67E24E0038AD89 /* pok2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88477E572B67E24E0038AD89 /* pok2Tests.swift */; };
 		88477E5F2B67E36F0038AD89 /* FormatterUnitTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88477E5E2B67E36F0038AD89 /* FormatterUnitTests.swift */; };
-		88477E672B67E58A0038AD89 /* pok2Tests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88477E662B67E58A0038AD89 /* pok2Tests.swift */; };
 		889449E62B3CA7D3002A3009 /* pok2App.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889449E52B3CA7D3002A3009 /* pok2App.swift */; };
 		889449E82B3CA7D3002A3009 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 889449E72B3CA7D3002A3009 /* ContentView.swift */; };
 		889449EA2B3CA7D9002A3009 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 889449E92B3CA7D9002A3009 /* Assets.xcassets */; };
@@ -29,7 +28,6 @@
 		88944A052B3CD37D002A3009 /* AuthManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88944A042B3CD37D002A3009 /* AuthManager.swift */; };
 		88944A152B3EDF52002A3009 /* pok2AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88944A142B3EDF52002A3009 /* pok2AppUITests.swift */; };
 		88944A172B3EDF52002A3009 /* pok2AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88944A162B3EDF52002A3009 /* pok2AppUITestsLaunchTests.swift */; };
-		88944A1D2B3EDFC1002A3009 /* DetailViewUITests in Sources */ = {isa = PBXBuildFile; fileRef = 88944A0A2B3EDA06002A3009 /* DetailViewUITests */; };
 		88A635722B59451600EB23A5 /* Card.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A635712B59451600EB23A5 /* Card.swift */; };
 		88A635752B5945C800EB23A5 /* MyContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A635742B5945C800EB23A5 /* MyContentView.swift */; };
 		88A635772B59462800EB23A5 /* ListOfCardsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A635762B59462800EB23A5 /* ListOfCardsView.swift */; };
@@ -42,13 +40,6 @@
 
 /* Begin PBXContainerItemProxy section */
 		88477E592B67E24E0038AD89 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 889449DA2B3CA7D3002A3009 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 889449E12B3CA7D3002A3009;
-			remoteInfo = pok2;
-		};
-		88477E682B67E58A0038AD89 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 889449DA2B3CA7D3002A3009 /* Project object */;
 			proxyType = 1;
@@ -74,8 +65,6 @@
 		88477E552B67E24E0038AD89 /* pok2AppUnitTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pok2AppUnitTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		88477E572B67E24E0038AD89 /* pok2Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pok2Tests.swift; sourceTree = "<group>"; };
 		88477E5E2B67E36F0038AD89 /* FormatterUnitTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormatterUnitTests.swift; sourceTree = "<group>"; };
-		88477E642B67E58A0038AD89 /* pok2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pok2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		88477E662B67E58A0038AD89 /* pok2Tests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pok2Tests.swift; sourceTree = "<group>"; };
 		889449E22B3CA7D3002A3009 /* pok2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = pok2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		889449E52B3CA7D3002A3009 /* pok2App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pok2App.swift; sourceTree = "<group>"; };
 		889449E72B3CA7D3002A3009 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -87,7 +76,6 @@
 		88944A002B3CBAE9002A3009 /* RealmLoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RealmLoadingView.swift; sourceTree = "<group>"; };
 		88944A022B3CD327002A3009 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		88944A042B3CD37D002A3009 /* AuthManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthManager.swift; sourceTree = "<group>"; };
-		88944A0A2B3EDA06002A3009 /* DetailViewUITests */ = {isa = PBXFileReference; lastKnownFileType = text; path = DetailViewUITests; sourceTree = "<group>"; };
 		88944A122B3EDF51002A3009 /* pok2AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = pok2AppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		88944A142B3EDF52002A3009 /* pok2AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pok2AppUITests.swift; sourceTree = "<group>"; };
 		88944A162B3EDF52002A3009 /* pok2AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = pok2AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
@@ -103,13 +91,6 @@
 
 /* Begin PBXFrameworksBuildPhase section */
 		88477E522B67E24E0038AD89 /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		88477E612B67E58A0038AD89 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -153,21 +134,12 @@
 			path = pok2AppUnitTests;
 			sourceTree = "<group>";
 		};
-		88477E652B67E58A0038AD89 /* pok2Tests */ = {
-			isa = PBXGroup;
-			children = (
-				88477E662B67E58A0038AD89 /* pok2Tests.swift */,
-			);
-			path = pok2Tests;
-			sourceTree = "<group>";
-		};
 		889449D92B3CA7D3002A3009 = {
 			isa = PBXGroup;
 			children = (
 				889449E42B3CA7D3002A3009 /* pok2 */,
 				88944A132B3EDF52002A3009 /* pok2AppUITests */,
 				88477E562B67E24E0038AD89 /* pok2AppUnitTests */,
-				88477E652B67E58A0038AD89 /* pok2Tests */,
 				889449E32B3CA7D3002A3009 /* Products */,
 				88477E3D2B6292BD0038AD89 /* Frameworks */,
 			);
@@ -179,7 +151,6 @@
 				889449E22B3CA7D3002A3009 /* pok2.app */,
 				88944A122B3EDF51002A3009 /* pok2AppUITests.xctest */,
 				88477E552B67E24E0038AD89 /* pok2AppUnitTests.xctest */,
-				88477E642B67E58A0038AD89 /* pok2Tests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -228,7 +199,6 @@
 		88944A132B3EDF52002A3009 /* pok2AppUITests */ = {
 			isa = PBXGroup;
 			children = (
-				88944A0A2B3EDA06002A3009 /* DetailViewUITests */,
 				88944A142B3EDF52002A3009 /* pok2AppUITests.swift */,
 				88944A162B3EDF52002A3009 /* pok2AppUITestsLaunchTests.swift */,
 				88477E4F2B67D7990038AD89 /* ListViewUITests.swift */,
@@ -301,24 +271,6 @@
 			productReference = 88477E552B67E24E0038AD89 /* pok2AppUnitTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		88477E632B67E58A0038AD89 /* pok2Tests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 88477E6A2B67E58A0038AD89 /* Build configuration list for PBXNativeTarget "pok2Tests" */;
-			buildPhases = (
-				88477E602B67E58A0038AD89 /* Sources */,
-				88477E612B67E58A0038AD89 /* Frameworks */,
-				88477E622B67E58A0038AD89 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				88477E692B67E58A0038AD89 /* PBXTargetDependency */,
-			);
-			name = pok2Tests;
-			productName = pok2Tests;
-			productReference = 88477E642B67E58A0038AD89 /* pok2Tests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
 		889449E12B3CA7D3002A3009 /* pok2 */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 889449F02B3CA7D9002A3009 /* Build configuration list for PBXNativeTarget "pok2" */;
@@ -372,10 +324,6 @@
 						CreatedOnToolsVersion = 15.0;
 						TestTargetID = 889449E12B3CA7D3002A3009;
 					};
-					88477E632B67E58A0038AD89 = {
-						CreatedOnToolsVersion = 15.0;
-						TestTargetID = 889449E12B3CA7D3002A3009;
-					};
 					889449E12B3CA7D3002A3009 = {
 						CreatedOnToolsVersion = 15.0;
 					};
@@ -404,20 +352,12 @@
 				889449E12B3CA7D3002A3009 /* pok2 */,
 				88944A112B3EDF51002A3009 /* pok2AppUITests */,
 				88477E542B67E24E0038AD89 /* pok2AppUnitTests */,
-				88477E632B67E58A0038AD89 /* pok2Tests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		88477E532B67E24E0038AD89 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		88477E622B67E58A0038AD89 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -453,14 +393,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		88477E602B67E58A0038AD89 /* Sources */ = {
-			isa = PBXSourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				88477E672B67E58A0038AD89 /* pok2Tests.swift in Sources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		889449DE2B3CA7D3002A3009 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -492,7 +424,6 @@
 			files = (
 				88477E502B67D7990038AD89 /* ListViewUITests.swift in Sources */,
 				88944A172B3EDF52002A3009 /* pok2AppUITestsLaunchTests.swift in Sources */,
-				88944A1D2B3EDFC1002A3009 /* DetailViewUITests in Sources */,
 				88944A152B3EDF52002A3009 /* pok2AppUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -504,11 +435,6 @@
 			isa = PBXTargetDependency;
 			target = 889449E12B3CA7D3002A3009 /* pok2 */;
 			targetProxy = 88477E592B67E24E0038AD89 /* PBXContainerItemProxy */;
-		};
-		88477E692B67E58A0038AD89 /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			target = 889449E12B3CA7D3002A3009 /* pok2 */;
-			targetProxy = 88477E682B67E58A0038AD89 /* PBXContainerItemProxy */;
 		};
 		88944A192B3EDF52002A3009 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
@@ -544,40 +470,6 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = cz.pef.mendelu.pok2AppUnitTests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pok2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/pok2";
-			};
-			name = Release;
-		};
-		88477E6B2B67E58A0038AD89 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = cz.pef.mendelu.pok2Tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_EMIT_LOC_STRINGS = NO;
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/pok2.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/pok2";
-			};
-			name = Debug;
-		};
-		88477E6C2B67E58A0038AD89 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				GENERATE_INFOPLIST_FILE = YES;
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = cz.pef.mendelu.pok2Tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
@@ -811,15 +703,6 @@
 			buildConfigurations = (
 				88477E5C2B67E24F0038AD89 /* Debug */,
 				88477E5D2B67E24F0038AD89 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		88477E6A2B67E58A0038AD89 /* Build configuration list for PBXNativeTarget "pok2Tests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				88477E6B2B67E58A0038AD89 /* Debug */,
-				88477E6C2B67E58A0038AD89 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

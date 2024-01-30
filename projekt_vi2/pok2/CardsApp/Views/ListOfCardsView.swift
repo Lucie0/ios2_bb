@@ -18,11 +18,18 @@ struct ListOfCardsView: View {
     
     var body: some View {
         NavigationStack {
-            List{
-                ForEach(cards){ c in
-                    CardRow(card: c)
-                        .listRowBackground(getColor(card: c))
-                        
+            VStack {
+                if (!cards.isEmpty) {
+                    List{
+                        ForEach(cards){ c in
+                            CardRow(card: c)
+                                .listRowBackground(getColor(card: c))
+                        }
+                    }
+                } else {
+                    VStack(alignment: .center) {
+                        Text("No cards, add new card")
+                    }
                 }
             }
             .accessibilityIdentifier("ListView_LIST")
@@ -30,18 +37,14 @@ struct ListOfCardsView: View {
             .navigationTitle("Cards")
             .toolbar {
                 ToolbarItemGroup(){
+                    // info
                     Button {
                         showingPopover.toggle()
                     } label: {
                         Image(systemName: "info.circle")
                     }
                     
-                    .background(Color.clear, in: Capsule())
-//                    .padding()
-//                    .clipShape(RoundedRectangle(cornerRadius: 15.0, style: .continuous))
-//                    .border(Color.blue)
-//                    .cornerRadius(15.0)
-                    
+                    // new card
                     NavigationLink("New card", destination: AddNewCardView(cards: $cards))
                         .accessibilityIdentifier("ListView_BTN_new_card")
 //
@@ -54,21 +57,25 @@ struct ListOfCardsView: View {
             }
             .popover(isPresented: $showingPopover) {
                 VStack(alignment: .leading, spacing: 10.0) {
+                    Text("Cards expiration")
+                        .font(.headline.weight(.bold))
                     InfoRow(color: .red, text: "Less than month left")
                     InfoRow(color: .yellow, text: "Less than 6 months left")
                     InfoRow(color: .green, text: "More than 6 months left")
                 }
+                .presentationDetents([.medium])
+                .presentationCornerRadius(50.0)
             }
             .onAppear(){
                 
                 // request for user permission
                 UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .badge, .sound]) { success, error in
-                            if success {
-                                print("All set!")
-                            } else if let error = error {
-                                print(error.localizedDescription)
-                            }
-                        }
+                    if success {
+                        print("All set!")
+                    } else if let error = error {
+                        print(error.localizedDescription)
+                    }
+                }
             }
         }
     }
@@ -133,6 +140,21 @@ struct InfoRow: View {
         
     }
 }
+
+//struct MyList: View {
+//    @ObservedResults(Card.self) var cards
+//    
+//    var body: some View {
+//        List{
+//            ForEach(cards){ c in
+//                CardRow(card: c)
+//                    .listRowBackground(getColor(card: c))
+//                
+//            }
+//            
+//        }
+//    }
+//}
 
 
 #Preview {

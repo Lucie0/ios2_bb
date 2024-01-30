@@ -29,4 +29,14 @@ class MyFormatter : ObservableObject {
         return dateFormatter
     }()
     
+    let payCardFormatter: DateFormatter = {
+        let dateFormatter = DateFormatter()
+        //        formatter.dateStyle = .short
+        //        formatter.timeStyle = .medium
+        dateFormatter.dateFormat = "MM/yy"
+        dateFormatter.timeZone = TimeZone.current
+        dateFormatter.locale = Locale.current
+        return dateFormatter
+    }()
+    
 }

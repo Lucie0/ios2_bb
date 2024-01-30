@@ -63,6 +63,7 @@ struct ScanDocumentView: UIViewControllerRepresentable {
             case "ISIC": date.wrappedValue = MyFormatter().isicFormatter.date(from:"01/" + result[1]) ?? Date.now
             case "OBCANSKY PRUKAZ": date.wrappedValue =  MyFormatter().itemFormatter.date(from: result[1]) ?? Date.now
             case "RIDICSKY PRUKAZ": date.wrappedValue =  MyFormatter().itemFormatter.date(from: result[1]) ?? Date.now
+            case "PLATEBNI KARTA": date.wrappedValue =  MyFormatter().payCardFormatter.date(from: result[1]) ?? Date.now
             default: date.wrappedValue =  MyFormatter().itemFormatter.date(from: result[1]) ?? Date.now
             }
             
@@ -121,7 +122,11 @@ struct ScanDocumentView: UIViewControllerRepresentable {
                     
                 }
                 if let date = recognizedText.range(of: "[0-9]{2}/[0-9]{4}", options: .regularExpression) {
-                    return ["ISIC", String(recognizedText[date.lowerBound..<date.upperBound])]
+                    
+                    return [
+                        "ISIC",
+                        String(recognizedText[date.lowerBound..<date.upperBound])
+                    ]
                 } else {
                     print("ISIC date not found")
                 }
@@ -135,7 +140,10 @@ struct ScanDocumentView: UIViewControllerRepresentable {
                 if let date = recognizedText.range(of:  "(PLATNOST DO|EXPIRY) *\n *[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}", options: .regularExpression){
                     let dateNew = recognizedText[date.lowerBound..<date.upperBound].range(of: "[0-9]{2}\\.[0-9]{2}\\.[0-9]{4}", options: .regularExpression)
                     
-                    return [String(recognizedText[prukaz.lowerBound..<prukaz.upperBound]), String(recognizedText[dateNew!.lowerBound..<dateNew!.upperBound])]
+                    return [
+                        String(recognizedText[prukaz.lowerBound..<prukaz.upperBound]),
+                        String(recognizedText[dateNew!.lowerBound..<dateNew!.upperBound])
+                    ]
                     //                Text("Date: " + recognizedText[dateNew!.lowerBound..<dateNew!.upperBound])
                 } else {
                     print("neni obcanka")
@@ -158,28 +166,47 @@ struct ScanDocumentView: UIViewControllerRepresentable {
                     print(recognizedText[date.lowerBound..<date.upperBound])
                     print(recognizedText[dateNew!.lowerBound..<dateNew!.upperBound])
                     
-                    return [String(recognizedText[prukaz.lowerBound..<prukaz.upperBound]),
-                            String(recognizedText[dateNew!.lowerBound..<dateNew!.upperBound])]
+                    return [
+                        String(recognizedText[prukaz.lowerBound..<prukaz.upperBound]),
+                        String(recognizedText[dateNew!.lowerBound..<dateNew!.upperBound])
+                    ]
                 } else {
-                    return [String(recognizedText[prukaz.lowerBound..<prukaz.upperBound]),
-                            ""]
+                    return [
+                        String(recognizedText[prukaz.lowerBound..<prukaz.upperBound]),
+                        ""
+                    ]
                 }
             } else {
                 //            Text("No ID card")
             }
             
             
-            if let zp = recognizedText.range(of: "K.D [Z2]P", options: .regularExpression){
+            if recognizedText.range(of: "K.D [Z2]P", options: .regularExpression) != nil{
                 print("*** ZP")
                 if let date = recognizedText.range(of: "[0-9]{2}/[0-9]{2}/[0-9]{4}", options: .regularExpression){
                     print(String(recognizedText[date.lowerBound..<date.upperBound]))
                     
-                    return [String("KARTA ZP"),
-                            String(recognizedText[date.lowerBound..<date.upperBound])]
+                    return [
+                        String("KARTA ZP"),
+                        String(recognizedText[date.lowerBound..<date.upperBound])
+                    ]
                 }
             } else {
                 print("Not recognized as zp")
             }
+            
+            if let paycard = recognizedText.range(of: "[0-9]{4}(.|\n)*[0-9]{4}(.|\n)*[0-9]{4}(.|\n)*[0-9]{4}", options: .regularExpression) {
+                print("*** PAY CARD")
+                if let date = recognizedText.range(of: "[0-9]{2)/[0-9]{2}", options: .regularExpression){
+                    print("** pay card date")
+                    print(recognizedText[date.lowerBound..<date.upperBound])
+                    return [
+                        "PLATEBNI KARTA",
+                        String(recognizedText[date.lowerBound..<date.upperBound])
+                    ]
+                }
+            }
+            //[paycard.lowerBound..<paycard.upperBound]
 
             
             return ["Not recognized", ""]
